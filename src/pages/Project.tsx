@@ -31,9 +31,15 @@ export function ProjectPage({ project }: { project: ProjectType }) {
                 </a>
               ) : null}
               {project.links.demo ? (
-                <Link to={project.links.demo} className="btn btn-primary">
-                  Open demo <ArrowRight size={12} />
-                </Link>
+                project.links.demo.startsWith('http') ? (
+                  <a href={project.links.demo} className="btn btn-primary" target="_blank" rel="noreferrer noopener">
+                    Open live app <ArrowUpRight size={12} />
+                  </a>
+                ) : (
+                  <Link to={project.links.demo} className="btn btn-primary">
+                    Open demo <ArrowRight size={12} />
+                  </Link>
+                )
               ) : null}
             </div>
           </div>
@@ -189,16 +195,26 @@ export function ProjectPage({ project }: { project: ProjectType }) {
               <div>
                 <h3>Try {project.title} yourself</h3>
                 <p>
-                  {project.slug === 'gaze' || project.slug === 'gazeswitch'
+                  {project.slug === 'gazeswitch'
                     ? 'The browser demo runs the same landmark and iris signals as the desktop app; all inference stays on your device.'
                     : project.slug === 'fairplay'
-                      ? 'The browser demo runs a real fingerprint index and matcher — not a recording of one.'
-                      : 'A guided walkthrough of the real workflows, with data stored on your device. The repository contains the full server implementation.'}
+                      ? 'FairPlay runs as a standalone web app: a 30-day airplay capture with the searchable log, station share and analysis charts. The fingerprint matcher stays in the desktop pipeline.'
+                      : project.slug === 'med-case'
+                        ? 'MED CASE runs as a standalone web app: pick a case, answer it in four steps, get the weighted self-evaluation, then switch to the trainer profile to grade it. Changes are saved in your browser.'
+                        : project.slug === 'tutortrack'
+                          ? 'TutorTrack runs as a standalone web app with three demo profiles — tutor, student and parent. Sessions, prepaid balances and homework review update live; data is saved in your browser.'
+                          : 'Budget Manager runs as a standalone web app: log transactions and compare a weekly, monthly or semester plan against actual spending, saved in your browser.'}
                 </p>
               </div>
-              <Link to={project.links.demo} className="btn btn-primary">
-                Open demo <ArrowRight size={12} />
-              </Link>
+              {project.links.demo.startsWith('http') ? (
+                <a href={project.links.demo} className="btn btn-primary" target="_blank" rel="noreferrer noopener">
+                  Open live app <ArrowUpRight size={12} />
+                </a>
+              ) : (
+                <Link to={project.links.demo} className="btn btn-primary">
+                  Open demo <ArrowRight size={12} />
+                </Link>
+              )}
             </div>
           </section>
         ) : null}

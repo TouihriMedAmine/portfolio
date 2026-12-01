@@ -93,7 +93,7 @@ export const projects: Project[] = [
     stack: ['Python', 'TensorFlow / Keras', 'librosa', 'YAMNet', 'NumPy', 'SciPy', 'SQLite', 'FastAPI', 'Django REST', 'React', 'Material UI', 'Recharts'],
     links: {
       repo: 'https://github.com/TouihriMedAmine/FairPlay.ai',
-      demo: '/demos/fairplay',
+      demo: 'https://fairplay-airplay-qvfmip5oruz.qoder.website',
     },
   },
   {
@@ -259,7 +259,7 @@ export const projects: Project[] = [
         ['Demo accounts', 'Student, trainer and admin accounts created by seed'],
       ],
       caveat:
-        'This is a course/portfolio platform, not a clinical tool. AI suggestions are labelled advisory and are not used for certification; hosted demos run with the AI layer disabled unless a local model is available.',
+        'This is a course/portfolio platform, not a clinical tool. AI suggestions are labelled advisory and are not used for certification. The hosted demo runs without the AI layer: cases, vocabulary and the weighted rubric are the originals, scoring is deterministic, and everything is stored in your browser.',
     },
     challenges: [
       {
@@ -283,7 +283,7 @@ export const projects: Project[] = [
     stack: ['Django 5', 'Django REST', 'SimpleJWT', 'React 19', 'Vite', 'SQLite', 'Ollama', 'pydantic'],
     links: {
       repo: 'https://github.com/TouihriMedAmine/MED-CASE',
-      demo: '/demos/medcase',
+      demo: 'https://med-case-qvfmip5oruz.qoder.website',
     },
   },
   {
@@ -353,7 +353,7 @@ export const projects: Project[] = [
         ['Portability', 'Node 22.5+, no native modules, single SQLite file'],
       ],
       caveat:
-        'The mobile client is an Expo app, not a web product. The hosted API is live and used by the app; the portfolio demo mirrors the workflows in the browser so they can be tried without installing an APK.',
+        'The mobile client is an Expo app. The hosted API is live and used by the app; the standalone web demo reproduces the tutor, student and parent workflows — sessions, prepaid balances, homework review, evening reminders — with data stored in your browser instead of a shared server.',
     },
     challenges: [
       {
@@ -377,7 +377,7 @@ export const projects: Project[] = [
     stack: ['TypeScript', 'Express 5', 'node:sqlite', 'Expo', 'React Native', 'JWT', 'Expo Push'],
     links: {
       repo: 'https://github.com/TouihriMedAmine/tutortrack',
-      demo: '/demos/tutortrack',
+      demo: 'https://tutortrack-qvfmip5oruz.qoder.website',
       live: 'https://tutortrack.enzonic.dev/api/health',
     },
   },
@@ -447,7 +447,7 @@ export const projects: Project[] = [
         ['Deployment', 'Frontend on GitHub Pages; API blueprint on Render'],
       ],
       caveat:
-        'The portfolio demo is a browser mirror of the planner with persistent local storage. The repository contains the full Django API; the previous hosted API is offline, and the frontend cannot authenticate without it.',
+        'The hosted demo is a standalone web version of the planner: the same ledger, period normalisation and budget rules, with persistent local storage. The repository contains the full Django API; the previous hosted API is offline, so the demo runs without it.',
     },
     challenges: [
       {
@@ -467,7 +467,7 @@ export const projects: Project[] = [
     stack: ['Django 5', 'Django REST', 'React 18', 'Vite', 'Tailwind', 'daisyUI', 'SQLite', 'Docker'],
     links: {
       repo: 'https://github.com/TouihriMedAmine/Budget-manager',
-      demo: '/demos/budget',
+      demo: 'https://budget-manager-qvfmip5oruz.qoder.website',
     },
   },
 ]

@@ -2,7 +2,7 @@ import { Link } from '../lib/router'
 import { site } from '../content/site'
 import { projects } from '../content/project-data'
 import { DemoVisual, Metrics, SectionHead, WorkRow } from '../components/ui'
-import { ArrowRight, GithubIcon, MailIcon } from '../components/Icons'
+import { ArrowRight, ArrowUpRight, GithubIcon, MailIcon } from '../components/Icons'
 
 export function Home() {
   return (
@@ -100,10 +100,10 @@ export function Home() {
             index="02 — Try it"
             title={
               <>
-                Demos that run <em>here</em>, not on a slide.
+                Demos that run <em>now</em>, not on a slide.
               </>
             }
-            note="Two run the real algorithms in your browser; three are guided walkthroughs of the actual workflows. Nothing is a screenshot."
+            note="GazeSwitch runs its real algorithm in your browser. The four other apps are deployed as standalone web apps on their own addresses — open them directly."
           />
           <div className="demo-grid">
             <Link to="/demos/gaze" className="demo-card reveal">
@@ -123,43 +123,44 @@ export function Home() {
               </div>
             </Link>
 
-            <Link to="/demos/fairplay" className="demo-card reveal" data-delay="1">
+            <a href="https://fairplay-airplay-qvfmip5oruz.qoder.website" target="_blank" rel="noreferrer noopener" className="demo-card reveal" data-delay="1">
               <DemoVisual variant="audio" />
               <span className="demo-badge">
-                <span className="status-dot" aria-hidden="true" /> Real DSP in the browser
+                <span className="status-dot" aria-hidden="true" /> Live app · hosted
               </span>
               <div className="demo-card-body">
-                <h3>Audio fingerprinting</h3>
+                <h3>FairPlay airplay dashboard</h3>
                 <p>
-                  A TypeScript port of the FairPlay matcher: STFT peaks, landmark hashes, offset histograms.
-                  Identify a degraded excerpt, record with your microphone, or upload a clip.
+                  A 30-day airplay capture across ten stations: searchable play log, top artists, station
+                  share, hourly and daily charts, print-ready report. The fingerprint matcher itself stays
+                  in the desktop pipeline.
                 </p>
                 <span className="demo-card-link">
-                  Open the demo <ArrowRight size={12} />
+                  Open the live app <ArrowUpRight size={12} />
                 </span>
               </div>
-            </Link>
+            </a>
           </div>
 
           <div className="demo-strip">
-            <Link to="/demos/medcase" className="demo-strip-item reveal">
-              <span className="demo-strip-kind">Guided walkthrough</span>
+            <a href="https://med-case-qvfmip5oruz.qoder.website" target="_blank" rel="noreferrer noopener" className="demo-strip-item reveal">
+              <span className="demo-strip-kind">Live app · hosted</span>
               <strong>MED CASE</strong>
-              <p>A student answers a case, the rubric scores it 40/30/20/10, and the formateur publishes a grade.</p>
-              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
-            </Link>
-            <Link to="/demos/tutortrack" className="demo-strip-item reveal" data-delay="1">
-              <span className="demo-strip-kind">Guided walkthrough</span>
+              <p>Answer a clinical case in four steps, get the weighted 40/30/20/10 self-evaluation, then grade it from the trainer side.</p>
+              <span className="demo-strip-link">Open <ArrowUpRight size={12} /></span>
+            </a>
+            <a href="https://tutortrack-qvfmip5oruz.qoder.website" target="_blank" rel="noreferrer noopener" className="demo-strip-item reveal" data-delay="1">
+              <span className="demo-strip-kind">Live app · hosted</span>
               <strong>TutorTrack</strong>
-              <p>Schedule a session, complete it, and watch prepaid payments recompute for pupils and parents.</p>
-              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
-            </Link>
-            <Link to="/demos/budget" className="demo-strip-item reveal" data-delay="2">
-              <span className="demo-strip-kind">Guided walkthrough</span>
+              <p>Three demo profiles — tutor, student, parent: sessions, prepaid balances, homework photos and the evening reminders.</p>
+              <span className="demo-strip-link">Open <ArrowUpRight size={12} /></span>
+            </a>
+            <a href="https://budget-manager-qvfmip5oruz.qoder.website" target="_blank" rel="noreferrer noopener" className="demo-strip-item reveal" data-delay="2">
+              <span className="demo-strip-kind">Live app · hosted</span>
               <strong>Budget Manager</strong>
               <p>Log transactions, then compare weekly, monthly and semester plans against real spending.</p>
-              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
-            </Link>
+              <span className="demo-strip-link">Open <ArrowUpRight size={12} /></span>
+            </a>
           </div>
         </div>
       </section>
