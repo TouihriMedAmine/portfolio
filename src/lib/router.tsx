@@ -46,7 +46,8 @@ export function useLocation() {
 }
 
 export function usePathname() {
-  return useLocation().split('?')[0]
+  const path = useLocation().split('?')[0]
+  return path.length > 1 ? path.replace(/\/+$/, '') : path
 }
 
 type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & { to: string; replace?: boolean }
