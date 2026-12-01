@@ -13,7 +13,7 @@ function subscribe(listener: () => void) {
   return () => listeners.delete(listener)
 }
 
-const getSnapshot = () => window.location.pathname + window.location.search
+const getSnapshot = () => window.location.pathname + window.location.search + window.location.hash
 
 function stripBase(value: string) {
   if (BASE && value.startsWith(BASE)) {
@@ -33,7 +33,14 @@ export function navigate(to: string, options: { replace?: boolean } = {}) {
   if (options.replace) window.history.replaceState(null, '', url)
   else window.history.pushState(null, '', url)
   emit()
-  window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+  const [, hash] = to.split('#')
+  if (hash) {
+    requestAnimationFrame(() => {
+      document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    })
+  } else {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' })
+  }
 }
 
 if (typeof window !== 'undefined') {
@@ -46,7 +53,7 @@ export function useLocation() {
 }
 
 export function usePathname() {
-  const path = useLocation().split('?')[0]
+  const path = useLocation().split(/[?#]/)[0]
   return path.length > 1 ? path.replace(/\/+$/, '') : path
 }
 
