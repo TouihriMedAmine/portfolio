@@ -1537,7 +1537,7 @@ ol {
     top: 70px;
     z-index: 89;
     padding: 10px var(--pad) 26px;
-    background: rgba(10, 10, 11, 0.97);
+    background: var(--ink);
     border-bottom: 1px solid var(--line);
     transform: translateY(-8px);
     opacity: 0;
@@ -1549,6 +1549,15 @@ ol {
     opacity: 1;
     transform: none;
     pointer-events: auto;
+  }
+
+  /* The panel lives inside the header's backdrop-filter layer, where a
+     translucent background is composited against the blur instead of
+     covering it. Drop the filter while the menu is available. */
+  .nav {
+    background: var(--ink);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 
   .nav-mobile a {
