@@ -103,7 +103,7 @@ export function Home() {
                 Demos that run <em>here</em>, not on a slide.
               </>
             }
-            note="Two of these systems can be exercised directly in this browser. The rest have guided walkthroughs of their real workflows."
+            note="Two run the real algorithms in your browser; three are guided walkthroughs of the actual workflows. Nothing is a screenshot."
           />
           <div className="demo-grid">
             <Link to="/demos/gaze" className="demo-card reveal">
@@ -138,6 +138,27 @@ export function Home() {
                   Open the demo <ArrowRight size={12} />
                 </span>
               </div>
+            </Link>
+          </div>
+
+          <div className="demo-strip">
+            <Link to="/demos/medcase" className="demo-strip-item reveal">
+              <span className="demo-strip-kind">Guided walkthrough</span>
+              <strong>MED CASE</strong>
+              <p>A student answers a case, the rubric scores it 40/30/20/10, and the formateur publishes a grade.</p>
+              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
+            </Link>
+            <Link to="/demos/tutortrack" className="demo-strip-item reveal" data-delay="1">
+              <span className="demo-strip-kind">Guided walkthrough</span>
+              <strong>TutorTrack</strong>
+              <p>Schedule a session, complete it, and watch prepaid payments recompute for pupils and parents.</p>
+              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
+            </Link>
+            <Link to="/demos/budget" className="demo-strip-item reveal" data-delay="2">
+              <span className="demo-strip-kind">Guided walkthrough</span>
+              <strong>Budget Manager</strong>
+              <p>Log transactions, then compare weekly, monthly and semester plans against real spending.</p>
+              <span className="demo-strip-link">Open <ArrowRight size={12} /></span>
             </Link>
           </div>
         </div>
